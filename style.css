@@ -312,3 +312,13 @@ h4.card-title.sub { margin: 2rem 0 0; }
   .chapter { grid-template-columns: 1fr; gap: 1rem; }
   .ch-head { position: static; }
 }
+
+/* selected contributions */
+.threads { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.75rem; max-width: 46rem; }
+.threads li { padding: 0.9rem 1rem; border: 1px solid var(--rule); border-radius: 3px; background: var(--paper-2); font-size: 0.98rem; color: var(--ink-2); line-height: 1.5; }
+.threads li > .mono { display: block; color: var(--accent); margin-bottom: 0.35rem; }
+.threads .cite { display: block; margin-top: 0.4rem; font-style: italic; color: var(--ink-3); font-size: 0.9rem; }
+.pubs-sub[hidden] { display: none; }
+.pub sup { color: var(--accent); }
+.coursework { margin-top: 1.75rem; }
+.coursework p { font-size: 0.98rem; color: var(--ink-2); }
