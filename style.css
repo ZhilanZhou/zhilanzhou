@@ -320,6 +320,8 @@ h4.card-title.sub { margin: 2rem 0 0; }
 .about h4.card-title.sub { max-width: 46rem; }
 .threads .cite { display: block; margin-top: 0.4rem; font-style: italic; color: var(--ink-3); font-size: 0.9rem; }
 .pubs-sub[hidden] { display: none; }
-.pub sup { color: var(--accent); }
+.corr { display: inline-block; margin-left: 0.2em; color: var(--accent); vertical-align: 0.35em; line-height: 0; }
+.corr svg { width: 0.7em; height: 0.53em; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; display: block; }
 .coursework { margin-top: 1.75rem; }
 .coursework p { font-size: 0.98rem; color: var(--ink-2); }
+.nowrap { white-space: nowrap; }
